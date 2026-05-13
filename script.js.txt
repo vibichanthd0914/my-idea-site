@@ -1,0 +1,55 @@
+function setMood(mood){
+
+    const body = document.body;
+    const title = document.getElementById("title");
+    const quote = document.getElementById("quote");
+
+    if(mood === "happy"){
+
+        body.style.background =
+        "linear-gradient(135deg,#ff9a00,#ff0058)";
+
+        title.innerHTML = "Happy Mode Activated";
+
+        quote.innerHTML =
+        "Smile energy detected. Dopamine rising.";
+
+    }
+
+    else if(mood === "sad"){
+
+        body.style.background =
+        "linear-gradient(135deg,#141e30,#243b55)";
+
+        title.innerHTML = "Healing Mode";
+
+        quote.innerHTML =
+        "Even storms eventually run out of rain.";
+
+    }
+
+    else if(mood === "focus"){
+
+        body.style.background =
+        "linear-gradient(135deg,#0f2027,#203a43,#2c5364)";
+
+        title.innerHTML = "Focus Mode";
+
+        quote.innerHTML =
+        "Deep concentration enabled.";
+
+    }
+
+    else if(mood === "energy"){
+
+        body.style.background =
+        "linear-gradient(135deg,#ff512f,#dd2476)";
+
+        title.innerHTML = "Energy Burst";
+
+        quote.innerHTML =
+        "Maximum performance state unlocked.";
+
+    }
+
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MoodShift AI</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="container">
+
+  <h1>MoodShift AI</h1>
+
+  <p class="tagline">
+    Your emotions control the internet experience.
+  </p>
+
+  <div class="moods">
+
+    <button onclick="setMood('happy')">
+      😀 Happy
+    </button>
+
+    <button onclick="setMood('sad')">
+      😔 Sad
+    </button>
+
+    <button onclick="setMood('focus')">
+      🧠 Focus
+    </button>
+
+    <button onclick="setMood('energy')">
+      ⚡ Energy
+    </button>
+
+  </div>
+
+  <div class="card">
+
+    <h2 id="title">
+      Welcome Human
+    </h2>
+
+    <p id="quote">
+      Select your mood to transform the experience.
+    </p>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
